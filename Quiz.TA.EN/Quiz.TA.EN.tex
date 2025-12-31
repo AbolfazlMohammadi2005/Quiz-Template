@@ -1,0 +1,96 @@
+% ==================================================
+% Academic Quiz Template
+% Plain, clean, and university-standard layout
+% ==================================================
+
+\documentclass[12pt,a4paper]{article}
+
+% --------------------------------------------------
+% Packages
+% --------------------------------------------------
+
+% Mathematical typesetting
+\usepackage{amsmath, amssymb, amstext}
+
+% Including figures
+\usepackage{graphicx}
+
+% Page geometry
+\usepackage{geometry}
+
+% Color support
+\usepackage{xcolor}
+
+% Custom headers and footers
+\usepackage{fancyhdr}
+
+% Line spacing control
+\usepackage{setspace}
+
+% Section title formatting
+\usepackage{titlesec}
+
+% --------------------------------------------------
+% Page setup
+% --------------------------------------------------
+
+% Standard academic margins
+\geometry{margin=1in}
+
+% Slightly increased line spacing for readability
+\setstretch{1.2}
+
+% --------------------------------------------------
+% Header and footer setup
+% --------------------------------------------------
+
+\pagestyle{fancy}
+\fancyhf{} % Clear default header/footer
+
+% Centered header: department and university
+\chead{Department of Physics -- K. N. Toosi University of Technology}
+
+% Centered footer: page number
+\cfoot{\thepage}
+
+% --------------------------------------------------
+% Section title formatting
+% --------------------------------------------------
+
+% Small, clean section titles without emphasis
+\titleformat{\section}{\normalsize}{\thesection.}{0.5em}{}
+
+% --------------------------------------------------
+% Document body
+% --------------------------------------------------
+
+\begin{document}
+	
+	% ------------------ Quiz title ------------------
+	\begin{center}
+		\vspace{-0.3cm}
+		Quiz: \underline{\hspace{4cm}}\\[0.3cm]
+		\rule{0.9\textwidth}{0.4pt}
+	\end{center}
+	
+	% ------------------ Student information ------------------
+	\vspace{0.5cm}
+	\begin{tabular}{|p{7cm}|p{7cm}|}
+		\hline
+		Name: & Student ID: \\
+		\hline
+	\end{tabular}
+	
+	\vspace{0.8cm}
+	
+	% ------------------ Questions ------------------
+	\section*{Questions}
+	
+	\begin{enumerate}
+		\item
+	\end{enumerate}
+	
+	\vspace{1cm}
+	Good luck!
+	
+\end{document}
